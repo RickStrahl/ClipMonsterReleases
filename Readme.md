@@ -1,8 +1,8 @@
-# Clip Monster Release v0.1.6
+# Clip Monster Release v0.1.8
 
 <img src="./ClipMonsterLogo.jpg" width=450>
 
-This repository holds the binary Windows releases of Clip Monster. This repository is used for historic storage of releases.
+This repository holds the binary Windows and Linux releases of Clip Monster. This repository is used for historic storage of releases.
 
 For more info on Markdown Monster please see:
 
@@ -10,8 +10,10 @@ For more info on Markdown Monster please see:
 
 ## Current Release
 
-* [Windows x64](https://github.com/RickStrahl/ClipMonsterReleases/releases/download/0.1.6/ClipMonster-0.1.6-win-x64-Setup.exe)
-* [Windows arm64](https://github.com/RickStrahl/ClipMonsterReleases/releases/download/0.1.6/ClipMonster-0.1.6-win-arm64-Setup.exe)
+* [Windows x64](https://github.com/RickStrahl/ClipMonsterReleases/releases/download/0.1.8/ClipMonster-0.1.8-win-x64-Setup.exe)
+* [Windows arm64](https://github.com/RickStrahl/ClipMonsterReleases/releases/download/0.1.8/ClipMonster-0.1.8-win-arm64-Setup.exe)
+* [Linux x64](https://github.com/RickStrahl/ClipMonsterReleases/releases/download/0.1.8/ClipMonster-0.1.8-linux-x64.tar.gz)
+* [Linux arm64](https://github.com/RickStrahl/ClipMonsterReleases/releases/download/0.1.8/ClipMonster-0.1.8-linux-arm64.tar.gz)
 
 Not available yet:
 
